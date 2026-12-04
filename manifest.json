@@ -1,0 +1,16 @@
+{
+  "slug": "alvo-da-ortografia",
+  "title": "Alvo da Ortografia",
+  "author": "Robert",
+  "authorClass": "8º A",
+  "discipline": "Português",
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["ortografia", "português", "escrita", "palavras"],
+  "description": "Jogo de ortografia em que o jogador clica apenas nas palavras escritas corretamente, espalhadas pela tela.",
+  "instructions": "Clique nas palavras escritas corretamente. Ao errar, aparece uma explicação curta e você pode tentar de novo. São 7 rodadas com dificuldade crescente.",
+  "duration": 180,
+  "version": "1.0.0",
+  "entry": "index.html",
+  "cover": "cover.svg",
+  "createdAt": "2026-12-04"
+}

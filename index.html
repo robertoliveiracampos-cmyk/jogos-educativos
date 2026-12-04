@@ -1,1 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alvo da Ortografia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho: título, rodada e pontuação -->
+  <header class="topo">
+    <h1 class="titulo">Alvo da Ortografia</h1>
+    <div class="painel">
+      <span id="textoRodada">Rodada 1 de 7</span>
+      <span id="textoPontos">Pontos: 0</span>
+    </div>
+  </header>
 
+  <!-- Área de instrução curta -->
+  <p id="instrucao" class="instrucao">
+    Clique apenas nas palavras escritas corretamente!
+  </p>
+
+  <!-- Área do jogo: onde as palavras aparecem espalhadas -->
+  <main id="areaJogo" class="area-jogo" aria-label="Área do jogo"></main>
+
+  <!-- Feedback curto após cada clique -->
+  <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+
+  <!-- Tela final (escondida até o fim) -->
+  <section id="telaFinal" class="tela-final escondido">
+    <h2>Fim de jogo!</h2>
+    <p id="resultadoFinal" class="resultado-final"></p>
+    <button id="botaoReiniciar" class="botao-grande" type="button">Jogar de novo</button>
+  </section>
+
+  <script src="game.js"></script>
+</body>
+</html>
